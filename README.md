@@ -31,8 +31,6 @@ Computer Science student passionate about AI, machine learning, automation, and 
 - 🚀 Build impactful AI and ML applications
 - 🔬 Explore applied machine learning research
 - ⚙️ Strengthen backend engineering skills
-- 💡 Create technology that solves real-world problems
-
 ---
 
 ⭐️ Thanks for stopping by — feel free to explore my repositories and reach out if you'd like to collaborate!
