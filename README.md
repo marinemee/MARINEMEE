@@ -1,7 +1,5 @@
 #  Marine here!
-
-Computer Science student passionate about AI, machine learning, automation, and backend development. I enjoy building practical software, exploring intelligent systems, and learning how emerging technologies can solve real-world problems.
-
+BSCS student with a premed bg
 **Languages**
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
