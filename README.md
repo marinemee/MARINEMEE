@@ -36,4 +36,3 @@ BSCS student with a premed bg
 
 ## Contribution Graph
 
-![Contribution snake](https://raw.githubusercontent.com/marinemee/marinemee/output/snake.svg)
