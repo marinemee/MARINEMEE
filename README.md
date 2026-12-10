@@ -36,4 +36,4 @@ BSCS student with a premed bg
 
 ## Contribution Graph
 
-![Marine's contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=marinemee&theme=github-compact&hide_border=true&area=true)
+![Contribution snake](https://raw.githubusercontent.com/marinemee/marinemee/output/snake.svg)
