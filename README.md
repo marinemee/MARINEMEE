@@ -33,3 +33,7 @@ BSCS student with a premed bg
 ---
 
 ⭐️ Thanks for stopping by — feel free to explore my repositories and reach out if you'd like to collaborate!
+
+## Contribution Graph
+
+![Marine's contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=marinemee&theme=github-compact&hide_border=true&area=true)
