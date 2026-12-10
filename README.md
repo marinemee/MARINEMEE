@@ -35,4 +35,5 @@ BSCS student with a premed bg
 ⭐️ Thanks for stopping by — feel free to explore my repositories and reach out if you'd like to collaborate!
 
 ## Contribution Graph
+![Contribution graph](./profile-summary-card-output/github_dark/0-profile-details.svg)
 
